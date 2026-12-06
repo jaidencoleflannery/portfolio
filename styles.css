@@ -1,5 +1,5 @@
 :root {
-  --font-family: "Inter";
+  --font-family: "Share Tech Mono", monospace;
   --font-weight: 400;
   --text-size: 1rem;
   --font-style: normal;
@@ -11,8 +11,8 @@
 }
 
 @font-face {
-  font-family: "Inter";
-  src: url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+  font-family: "Share Tech Mono", monospace;
+  src: url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
 }
 
 *,*::before,*::after {
