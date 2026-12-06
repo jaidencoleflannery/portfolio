@@ -18,7 +18,7 @@
   -webkit-user-select: none; /* Safari */
   -ms-user-select: none; /* IE 10 and IE 11 */
   user-select: none; /* Standard syntax */
-  font-family: "Ingram Mono";
+  font-family: var(--font-family);
 }
 
 html {
@@ -121,4 +121,3 @@ a::after.no-anim {
   box-shadow: rgba(255, 255, 255, 0.05) 0px 30px 60px -8px inset, rgba(255, 255, 255, 0.05) 0px 18px 36px -8px inset;
   border: 1px solid var(--border-color);
 }
-
