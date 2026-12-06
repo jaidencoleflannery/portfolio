@@ -1,15 +1,30 @@
 @import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
 
 :root {
+  color-scheme: light dark;
   --font-family: "Share Tech Mono", monospace;
   --font-weight: 400;
   --text-size: 1rem;
   --font-style: normal;
   --fg-color: #343a40;
   --bg-color: #ffffff;
+  --bg-edge-color: rgba(220, 220, 220, 0.2);
+  --home-link-color: #386641;
   --code-fg-color: blue;
   --code-bg-color: #ffffff;
   --border-color: #eeeeee;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fg-color: #e0e4e8;
+    --bg-color: #181a1b;
+    --bg-edge-color: #202325;
+    --home-link-color: #9cd6a6;
+    --code-fg-color: #9bbcff;
+    --code-bg-color: #1e2123;
+    --border-color: #3a4044;
+  }
 }
 
 *,*::before,*::after {
@@ -44,8 +59,7 @@ body {
   font-weight:var(--font-weight);
   line-height: 1.6em;
   color:var(--fg-color);
-  background:var(--bg-color);
-  background: radial-gradient(circle,rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 1) 40%, rgba(220, 220, 220, 0.2) 100%);
+  background: var(--bg-color) radial-gradient(circle, var(--bg-color) 40%, var(--bg-edge-color) 100%);
   transition:background var(--speed),color var(--speed);
   overflow: auto;
   padding: 2rem; 
@@ -55,11 +69,16 @@ body {
 
 a {
   all: unset;
-  color:inherit;
+  color: var(--code-fg-color);
+  cursor: pointer;
   text-decoration:none;
   position:relative;
   display:inline-block;
   transition:color var(--speed)
+}
+
+.home a {
+  color: var(--home-link-color);
 }
 
 a:hover::after,a:focus-visible::after { 
