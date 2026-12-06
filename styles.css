@@ -17,13 +17,13 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --fg-color: #e0e4e8;
-    --bg-color: #181a1b;
-    --bg-edge-color: #202325;
-    --home-link-color: #9cd6a6;
-    --code-fg-color: #9bbcff;
-    --code-bg-color: #1e2123;
-    --border-color: #3a4044;
+    --fg-color: #ebeae8;
+    --bg-color: #101010;
+    --bg-edge-color: #121110;
+    --home-link-color: #e4ff8f;
+    --code-fg-color: #444444;
+    --code-bg-color: #ebeae8;
+    --border-color: #121110;
   }
 }
 
