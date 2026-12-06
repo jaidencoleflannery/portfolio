@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
 :root {
   --font-family: "Share Tech Mono", monospace;
   --font-weight: 400;
@@ -8,11 +10,6 @@
   --code-fg-color: blue;
   --code-bg-color: #ffffff;
   --border-color: #eeeeee;
-}
-
-@font-face {
-  font-family: "Share Tech Mono", monospace;
-  src: url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
 }
 
 *,*::before,*::after {
